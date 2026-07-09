@@ -17,7 +17,6 @@ Rather than treating phishing simulation as a purely technical control, this pro
 The answer is a suite of four formal, standalone security policies that together govern the full lifecycle of a phishing simulation program.
 
 ---
----
 
 ## 📋 The Four Policies
 
